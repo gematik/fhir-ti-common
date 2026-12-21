@@ -1,3 +1,14 @@
+### Version 1.5.1
+
+#### Medikationsprozess (dgMP)
+- In _TIMedicationDgMP_ und _TIMedicationPZNIngredientDgMP_ wurde die Extension _MedicationIngredientAmountExtensions_ (Slice _amountText_) an _Medication.ingredient.strength_ als Must Support (MS) gekennzeichnet.
+
+#### Anforderungen
+
+Neue Anforderungen wurden hinzugefügt, bestehende geändert und nicht mehr benötigte gelöscht. Die folgenden Release Notes geben einen detaillierten Überblick über alle Anpassungen.
+
+{% include release-notes.html version="1.5.1" diff_to="1.5.0" with_links=true %}
+
 ### Version 1.5.0
 
 #### Akteure
@@ -51,9 +62,7 @@
 
 #### Anforderungen
 
-Neue Anforderungen wurden hinzugefügt, bestehende geändert und nicht mehr benötigte gelöscht. Die folgenden Release Notes geben einen detaillierten Überblick über alle Anpassungen.
-
-{% include release-notes.html version="1.5.0" diff_to="1.4.0" with_links=true %}
+{% include release-notes.html version="1.5.0" with_links=false %}
 
 ### Version 1.4.1
 

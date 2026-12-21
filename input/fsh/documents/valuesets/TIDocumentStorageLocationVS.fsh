@@ -1,6 +1,6 @@
 ValueSet: TIDocumentStorageLocationVS
 Id: ti-document-storage-location-vs
-Title: "TI Document Storage Location"
+Title: "TI Document Storage Location ValueSet"
 Description: "Zulässige Quellsysteme für TI-MHD-Dokumente."
 * insert Meta-VS
 

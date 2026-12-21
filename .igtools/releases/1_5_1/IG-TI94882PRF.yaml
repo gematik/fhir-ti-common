@@ -1,0 +1,26 @@
+actor:
+- EPA-MHD-Service
+- EPA-Medication-Service
+- EPA-Patient-Service
+conformance: SHALL
+content_hash: 3c85fc43b913a861b6622df88e37fa6ae5bb98ec62cd1dd9c0670d960d0e5055
+created: '2025-03-10T17:01:48.083983'
+date: '2026-11-25T07:22:52.424985'
+key: IG-TI94882PRF
+modified: '2026-11-25T07:22:52.424985'
+release_status: STABLE
+source: input/pagecontent/general-principles.md
+status: ACTIVE
+test_procedures:
+  EPA-MHD-Service:
+  - Produkttest
+  EPA-Medication-Service:
+  - Produkttest
+  EPA-Patient-Service:
+  - Produkttest
+text: Der FHIR Data Service MUSS sicherstellen, dass bei jeder Aktualisierung einer
+  FHIR-Instanz, die deren Inhalt ändert, die <i>Meta.versionId</i> angepasst wird.
+  Das Element <i>Meta.lastUpdated</i> MUSS dabei auf den Zeitpunkt der Aktualisierung
+  gesetzt werden.
+title: Aktualisierung von Meta.versionId und Meta.lastUpdated bei einer Änderung
+version: 1

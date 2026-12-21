@@ -1,6 +1,6 @@
 ValueSet: ContextCodeVS
 Id: context-code
-Title: "Context Codes"
+Title: "Context Codes ValueSet"
 Description: "Codes that define the context of a resource instance in the ePA context"
 * insert Meta-VS
 // preserve the version

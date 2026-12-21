@@ -33,7 +33,7 @@ Die FHIR-Schnittstellen eines FHIR Data Service unterstützen standardmäßige [
 #### fullUrl in FHIR Bundles
 
 <requirement conformance="SHALL" key="IG-TI64797XGV" title="Formatierungsvorgaben für das fullUrl-Feld in FHIR-Bundles" version="0">
-    <meta lockversion="true"/>
+    <meta lockversion="false"/>
     <actor name="EPA-Audit-Service" description="EPA-Audit-Service">
         <testProcedure id="Produkttest">funkt. Eignung: Test Produkt/FA</testProcedure>
     </actor>
@@ -79,7 +79,7 @@ Die FHIR-Schnittstellen eines FHIR Data Service unterstützen standardmäßige [
 </requirement>
 
 <requirement conformance="SHALL" key="IG-TI95143N18" title="Formatierung von Referenzen im fullUrl-Feld" version="2">
-    <meta lockversion="true"/>
+    <meta lockversion="false"/>
     <actor name="EPA-Audit-Service" description="EPA-Audit-Service">
         <testProcedure id="Produkttest">funkt. Eignung: Test Produkt/FA</testProcedure>
     </actor>
@@ -162,7 +162,7 @@ Diese Abfrage gibt ein <i>Search Set Bundle</i> zurück, welches alle im FHIR Da
 In der FHIR-Spezifikation ist <i>_revinclude</i> ein Suchparameter, der es ermöglicht, Ressourceninstanzen in die Ergebnismenge einzubeziehen, die jeweils auf die primäre Ressourceninstanz verweisen.
 
 <requirement conformance="SHALL" key="IG-TI44886ZXA" title="Unterstützung der _revinclude-Suche im FHIR Data Service gemäß FHIR" version="2">
-    <meta lockversion="true"/>
+    <meta lockversion="false"/>
     <actor name="EPA-Medication-Service" description="EPA-Medication-Service">
         <testProcedure id="Produkttest">funkt. Eignung: Test Produkt/FA</testProcedure>
     </actor>
@@ -733,7 +733,7 @@ GET [base]/epa/audit/api/v1/fhir/AuditEvent?_sort=action,-date
 ```
 
 <requirement conformance="SHALL" key="IG-TI00141ZJ2" title="Sortierung des Datentyps Period" version="1">
-    <meta lockversion="true"/>
+    <meta lockversion="false"/>
     <actor name="EPA-Audit-Service" description="EPA-Audit-Service">
         <testProcedure id="Produkttest">funkt. Eignung: Test Produkt/FA</testProcedure>
     </actor>

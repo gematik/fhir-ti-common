@@ -86,7 +86,7 @@ GET [base]/epa/audit/api/v1/fhir/AuditEvent?_count=0&_total=accurate
 <br/>
 
 <requirement conformance="SHALL" key="IG-TI37232GDE" title="Unterstützung Seitennavigationslinks für Paginierungsfunktion" version="2">
-    <meta lockversion="true"/>
+    <meta lockversion="false"/>
     <actor name="EPA-Audit-Service" description="EPA-Audit-Service">
         <testProcedure id="Produkttest">funkt. Eignung: Test Produkt/FA</testProcedure>
     </actor>

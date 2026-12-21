@@ -108,7 +108,7 @@ Die Validierung von Dosierungen gilt jeweils für freitextliche Dosierinformatio
 </requirement>
 
 <requirement conformance="SHALL" key="IG-TI96213YXB" title="Strukturierte Dosierung - Validierung der generierten Dosierungsangabe" version="0">
-    <meta lockversion="true"/>
+    <meta lockversion="false"/>
     <actor name="TI-Flow_FD" description="TI-Flow-Fachdienst">
         <testProcedure id="Produkttest">funkt. Eignung: Test Produkt/FA</testProcedure>
     </actor>
@@ -177,7 +177,7 @@ angegebene String den Vorgaben der Validierung von strukturierten Dosierungen en
 </requirement>
 
 <requirement conformance="SHALL" key="IG-TI20681JNN" title="Strukturierte Dosierung - Rückgabe erwarteter Dosierungstext" version="0">
-    <meta lockversion="true"/>
+    <meta lockversion="false"/>
     <actor name="TI-Flow_FD" description="TI-Flow-Fachdienst">
         <testProcedure id="Produkttest">funkt. Eignung: Test Produkt/FA</testProcedure>
     </actor>
